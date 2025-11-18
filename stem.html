@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برنامج علوم وSTEAM</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            color: #006400;
+        }
+        .experiment {
+            background-color: #e0ffff;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 500px;
+        }
+        img {
+            width: 80%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            background-color: #008cba;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #005f5f;
+        }
+        p.result {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>برنامج علوم وSTEAM</h1>
+
+    <div class="experiment">
+        <h2>1. البالون والخل والبيكنج صودا</h2>
+        <img src="https://i.imgur.com/1dOZpCz.jpg" alt="تجربة البالون">
+        <p>اضغط الزر لرؤية ماذا يحدث:</p>
+        <button onclick="showResult(1, 'تبدأ البالونة بالانتفاخ بسبب الغاز الناتج عن التفاعل!')">عرض النتيجة</button>
+        <p id="result1" class="result"></p>
+    </div>
+
+    <div class="experiment">
+        <h2>2. الطفو والغرق</h2>
+        <img src="https://i.imgur.com/qx6yGlE.jpg" alt="تجربة الطفو">
+        <p>اضغط الزر لمعرفة لماذا يطفو بعض الأشياء:</p>
+        <button onclick="showResult(2, 'الأجسام الأقل كثافة من الماء تطفو، والأجسام الأكثر كثافة تغرق.')">عرض النتيجة</button>
+        <p id="result2" class="result"></p>
+    </div>
+
+    <div class="experiment">
+        <h2>3. البالون الساخن والبارد</h2>
+        <img src="https://i.imgur.com/UMw1y2M.jpg" alt="تجربة البالون والهواء">
+        <p>اضغط الزر لتعرف ماذا يحدث للهواء عند التسخين والتبريد:</p>
+        <button onclick="showResult(3, 'الهواء الساخن يتمدد ويملأ البالون، بينما الهواء البارد ينكمش.')">عرض النتيجة</button>
+        <p id="result3" class="result"></p>
+    </div>
+
+    <div class="experiment">
+        <h2>4. ألوان الحليب والصابون</h2>
+        <img src="https://i.imgur.com/2L7OYsR.jpg" alt="تجربة الحليب">
+        <p>اضغط الزر لرؤية تأثير الصابون على ألوان الحليب:</p>
+        <button onclick="showResult(4, 'الصابون يحرك الدهون في الحليب، فتتحرك الألوان بشكل مذهل!')">عرض النتيجة</button>
+        <p id="result4" class="result"></p>
+    </div>
+
+    <div class="experiment">
+        <h2>5. الكرة الطائرة والماء</h2>
+        <img src="https://i.imgur.com/9H3X3N7.jpg" alt="تجربة الكرة الطائرة">
+        <p>اضغط الزر لمعرفة سبب طفو الكرة على الماء:</p>
+        <button onclick="showResult(5, 'الكرة تحتوي على هواء بداخلها، مما يقلل كثافتها ويجعلها تطفو.')">عرض النتيجة</button>
+        <p id="result5" class="result"></p>
+    </div>
+
+    <script>
+        function showResult(number, message) {
+            document.getElementById('result' + number).innerText = message;
+        }
+    </script>
+</body>
+</html>
